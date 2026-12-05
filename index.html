@@ -62,17 +62,17 @@
     .book-hero-banner .bhb-btn { display: inline-block; font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: 0.06em; background: linear-gradient(180deg, #b98e3e 0%, #8f6a26 52%, #6e5018 100%); color: #fdf3d0; border: 1px solid #54400f; border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,240,190,.55), inset 0 -3px 6px rgba(40,28,2,.5), 0 5px 12px rgba(30,26,22,.4); text-shadow: 0 1px 2px rgba(30,20,0,.6); padding: 0.55rem 1.7rem; text-decoration: none; margin: 0 0.5rem 0.4rem 0; }
     .book-hero-banner .bhb-btn:hover { filter: brightness(1.1); }
 
-    /* Equal-height pair: book banner + Townstamp banner share the same inner min-height */
+    /* Slim banners: both the height of the old Townstamp strip, full width */
     .book-hero-banner { margin-bottom: 0; }
-    .book-hero-banner .bhb-inner, .app-hero-banner .ahb-inner { min-height: 192px; box-sizing: border-box; }
+    .book-hero-banner .bhb-inner { padding: 1rem 1.25rem; min-height: 80px; box-sizing: border-box; }
+    .book-hero-banner .bhb-cover { width: auto; height: 48px; }
+    .book-hero-banner .bhb-line { flex: 1 1 340px; margin: 0; color: var(--cream); }
+    .book-hero-banner .bhb-line strong { color: var(--gold-light); font-family: "Cinzel", Georgia, serif; letter-spacing: 0.04em; }
     .app-hero-banner { background: linear-gradient(to bottom, #38322a, #211c16); border-bottom: 2px solid var(--gold); margin: 0 0 1.25rem; }
-    .app-hero-banner .ahb-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 1.4rem; max-width: 1060px; margin: 0 auto; padding: 0.85rem 1.25rem; }
-    .app-hero-banner .ahb-icon { height: 153px; width: auto; border: 1px solid var(--gold); border-radius: 22%; box-shadow: 0 6px 14px rgba(0,0,0,.5); }
-    .app-hero-banner .ahb-text { flex: 1 1 260px; }
-    .app-hero-banner .ahb-kicker { color: var(--gold-light); font-weight: 700; letter-spacing: 0.18em; font-size: 0.78rem; margin: 0 0 0.3rem; }
-    .app-hero-banner .ahb-title { color: var(--gold-light); font-size: 1.65rem; letter-spacing: 0.05em; margin: 0 0 0.4rem; text-transform: uppercase; }
-    .app-hero-banner .ahb-sub { color: var(--cream); font-style: italic; margin: 0 0 0.5rem; }
-    .app-hero-banner .ahb-price { color: var(--gold-light); font-weight: 700; margin: 0 0 0.55rem; }
+    .app-hero-banner .ahb-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 1.4rem; max-width: 1060px; margin: 0 auto; padding: 1rem 1.25rem; min-height: 80px; box-sizing: border-box; }
+    .app-hero-banner .ahb-icon { height: 48px; width: auto; border: 1px solid var(--gold); border-radius: 22%; box-shadow: 0 6px 14px rgba(0,0,0,.5); }
+    .app-hero-banner .ahb-line { flex: 1 1 340px; margin: 0; color: var(--cream); }
+    .app-hero-banner .ahb-line strong { color: var(--gold-light); font-family: "Cinzel", Georgia, serif; letter-spacing: 0.04em; }
     .app-hero-banner .ahb-btns { margin: 0; }
     .app-hero-banner .ahb-btn { display: inline-block; font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: 0.06em; background: linear-gradient(180deg, #b98e3e 0%, #8f6a26 52%, #6e5018 100%); color: #fdf3d0; border: 1px solid #54400f; border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,240,190,.55), inset 0 -3px 6px rgba(40,28,2,.5), 0 5px 12px rgba(30,26,22,.4); text-shadow: 0 1px 2px rgba(30,20,0,.6); padding: 0.55rem 1.7rem; text-decoration: none; margin: 0 0.5rem 0.4rem 0; }
     .app-hero-banner .ahb-btn:hover { filter: brightness(1.1); }
@@ -109,25 +109,15 @@
     <section class="book-hero-banner" aria-label="The book">
       <div class="bhb-inner">
         <img class="bhb-cover" src="photos/book-cover.png" alt="Buen Camino, Brother book cover - two pilgrims with the bronze pilgrim statue in León">
-        <div class="bhb-text">
-          <p class="bhb-kicker">&#10013; The Book Is Out &#10013;</p>
-          <h2 class="bhb-title">Buen Camino, Brother</h2>
-          <p class="bhb-sub">A WhatsApp Story - two pilgrims, eight caminos, and a daily chat between Canada and Germany since 2019.</p>
-          <p class="bhb-price">$11.99 CAD &middot; $9.99 USD &middot; &euro;8.99 &middot; Free with Kindle Unlimited</p>
-          <p class="bhb-btns"><a class="bhb-btn" href="book.html">Learn More</a> <a class="bhb-btn" href="https://www.amazon.ca/dp/B0HK6WG43X">Buy on Amazon</a></p>
-        </div>
+        <p class="bhb-line"><strong>Buen Camino, Brother</strong> - A WhatsApp Story &middot; $11.99 CAD &middot; $9.99 USD &middot; &euro;8.99 &middot; Free with Kindle Unlimited</p>
+        <p class="bhb-btns"><a class="bhb-btn" href="book.html">Learn More</a> <a class="bhb-btn" href="https://www.amazon.ca/dp/B0HK6WG43X">Buy on Amazon</a></p>
       </div>
     </section>
     <section class="app-hero-banner" aria-label="The app">
       <div class="ahb-inner">
         <img class="ahb-icon" src="photos/townstamp-icon.png" alt="Townstamp app icon">
-        <div class="ahb-text">
-          <p class="ahb-kicker">&#10022; Our New App Is Live &#10022;</p>
-          <h2 class="ahb-title">Townstamp</h2>
-          <p class="ahb-sub">The travel journal that stamps every entry with the town and the date.</p>
-          <p class="ahb-price">Free to download &middot; Full unlock $6.99 CAD</p>
-          <p class="ahb-btns"><a class="ahb-btn" href="https://apps.apple.com/app/id6827766912?ppid=e253ce64-1b45-4a03-9bd2-8c7f7e5dd1bc">Get Townstamp</a></p>
-        </div>
+        <p class="ahb-line"><strong>Townstamp</strong> - the travel journal that stamps every entry with the town and the date &middot; Free to download</p>
+        <p class="ahb-btns"><a class="ahb-btn" href="https://apps.apple.com/app/id6827766912?ppid=e253ce64-1b45-4a03-9bd2-8c7f7e5dd1bc">Get Townstamp</a></p>
       </div>
     </section>
     <div class="wrap">
