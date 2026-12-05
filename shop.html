@@ -72,6 +72,11 @@
     .row2 { gap: 0.9rem; margin: 0.7rem 0; }
     .pcard .ph { aspect-ratio: 5/1; }
     .pcard .pb { padding: 0.5rem 1rem 0.6rem; font-size: 0.95rem; }
+    /* Side-by-side cards: words and buttons on the left, picture on the right */
+    .pcard { flex-direction: row; }
+    .pcard .pb { order: 1; }
+    .pcard .ph { order: 2; width: 168px; flex: none; aspect-ratio: auto; }
+    @media (max-width: 640px) { .pcard .ph { width: 118px; } }
     .notify-band { margin: 2rem 0; padding: 1.2rem 1.4rem; border: 2px solid var(--gold); background: #fdf8ea; text-align: center; }
 
   </style>
